@@ -17,10 +17,7 @@ export default function About() {
           </div>
           <div>
             <p className="text-lg leading-8 text-slate-300">
-              I&apos;m a Software Engineering student at Haramaya University and co-founder of Afran Tech Hub. My work sits at the intersection of thoughtful product design and dependable engineering.
-            </p>
-            <p className="mt-5 leading-7 text-slate-400">
-              I enjoy creating platforms that make education, operations, and everyday work simpler. Whether I&apos;m designing a role-based education system or a focused mobile experience, I bring curiosity, ownership, and a bias toward shipping.
+              As a Full Stack Developer, I specialize in building scalable and maintainable applications. With experience in both web and mobile platforms, I focus on delivering high-quality digital experiences using the MERN stack and ASP.NET Core. Currently pursuing Software Engineering at Haramaya University.
             </p>
           </div>
         </div>
