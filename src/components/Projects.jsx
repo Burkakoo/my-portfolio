@@ -22,6 +22,20 @@ const projects = [
     tags: ['Node.js', 'Express', 'REST API'],
     github: 'https://github.com/Burkakoo/Employee-management-system',
   },
+  {
+    number: '04',
+    title: 'Bonsa Portfolio',
+    description: 'A personal portfolio website for Bonsa H. Mohammed, built with React and Vite and prepared for static deployment.',
+    tags: ['React', 'Vite', 'JavaScript'],
+    github: 'https://github.com/Burkakoo/Bonsa',
+  },
+  {
+    number: '05',
+    title: 'Olyad Portfolio',
+    description: 'A personal portfolio and CV website built with React and Vite, including project assets and certificate content.',
+    tags: ['React', 'Vite', 'JavaScript'],
+    github: 'https://github.com/Burkakoo/Olyad',
+  },
 ];
 
 export default function Projects() {

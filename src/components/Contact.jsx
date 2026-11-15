@@ -1,4 +1,4 @@
-import { FaArrowRight, FaEnvelope, FaGithub, FaLinkedinIn } from 'react-icons/fa';
+import { FaArrowRight, FaEnvelope, FaGithub, FaLinkedinIn, FaTelegramPlane } from 'react-icons/fa';
 
 export default function Contact() {
   return (
@@ -16,6 +16,7 @@ export default function Contact() {
         </div>
         <div className="mt-12 flex flex-wrap gap-6 border-t border-white/10 pt-6 text-sm text-slate-400">
           <a href="mailto:burkamuhammed12@gmail.com" className="flex items-center gap-2 transition hover:text-cyan-300"><FaEnvelope /> burkamuhammed12@gmail.com</a>
+          <a href="https://t.me/BurkaJaalalaa" target="_blank" rel="noreferrer" className="flex items-center gap-2 transition hover:text-cyan-300"><FaTelegramPlane /> @BurkaJaalalaa</a>
           <a href="https://github.com/Burkakoo" target="_blank" rel="noreferrer" className="flex items-center gap-2 transition hover:text-cyan-300"><FaGithub /> GitHub</a>
           <a href="https://www.linkedin.com/in/burkalink" target="_blank" rel="noreferrer" className="flex items-center gap-2 transition hover:text-cyan-300"><FaLinkedinIn /> LinkedIn</a>
         </div>
