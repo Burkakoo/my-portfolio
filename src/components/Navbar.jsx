@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import { FaBars, FaGithub, FaTimes } from 'react-icons/fa';
+import { FaBars, FaGithub, FaMoon, FaSun, FaTimes } from 'react-icons/fa';
 import profileImage from '../assets/photos/profile.jpg';
 
-export default function Navbar() {
+export default function Navbar({ darkMode, setDarkMode }) {
   const [open, setOpen] = useState(false);
   const links = [
     { label: 'About', href: '#about' },
@@ -12,6 +12,11 @@ export default function Navbar() {
   ];
 
   const closeMenu = () => setOpen(false);
+  const toggleTheme = () => {
+    const nextDarkMode = !darkMode;
+    setDarkMode(nextDarkMode);
+    localStorage.setItem('theme', nextDarkMode ? 'dark' : 'light');
+  };
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-slate-950/85 backdrop-blur-xl">
@@ -30,9 +35,15 @@ export default function Navbar() {
           <a href="https://github.com/Burkakoo" target="_blank" rel="noreferrer" aria-label="GitHub" className="text-slate-300 transition hover:text-cyan-300">
             <FaGithub size={19} />
           </a>
+          <button onClick={toggleTheme} aria-label={`Switch to ${darkMode ? 'light' : 'dark'} mode`} className="text-slate-300 transition hover:text-cyan-300">
+            {darkMode ? <FaSun size={17} /> : <FaMoon size={17} />}
+          </button>
         </div>
 
         <div className="flex items-center gap-4 md:hidden">
+          <button onClick={toggleTheme} aria-label={`Switch to ${darkMode ? 'light' : 'dark'} mode`} className="text-slate-300 transition hover:text-cyan-300">
+            {darkMode ? <FaSun size={17} /> : <FaMoon size={17} />}
+          </button>
           <button onClick={() => setOpen(!open)} aria-label="Toggle navigation menu" className="text-slate-300">
             {open ? <FaTimes size={20} /> : <FaBars size={20} />}
           </button>

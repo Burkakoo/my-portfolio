@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { FaArrowUp } from 'react-icons/fa';
 import Hero from './components/Hero';
 import About from './components/About';
@@ -7,10 +8,12 @@ import Contact from './components/Contact';
 import Navbar from './components/Navbar';
 
 export default function App() {
+  const [darkMode, setDarkMode] = useState(() => localStorage.getItem('theme') !== 'light');
+
   return (
-    <div className="dark">
+    <div className={darkMode ? 'dark' : 'light-theme'}>
       <div className="min-h-screen bg-slate-950 text-slate-100 selection:bg-cyan-300 selection:text-slate-950 dark:bg-slate-950">
-        <Navbar />
+        <Navbar darkMode={darkMode} setDarkMode={setDarkMode} />
         <main>
           <Hero />
           <About />
