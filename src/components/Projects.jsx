@@ -36,6 +36,27 @@ const projects = [
     tags: ['React', 'Vite', 'JavaScript'],
     github: 'https://github.com/Burkakoo/Olyad',
   },
+  {
+    number: '06',
+    title: 'EthioPrep',
+    description: 'An Ethiopian entrance exam preparation platform with web and mobile experiences, REST APIs, authentication, and MongoDB-backed content.',
+    tags: ['React', 'React Native', 'Node.js', 'MongoDB'],
+    github: 'https://github.com/Burkakoo/ETHIOPREP_APP',
+  },
+  {
+    number: '07',
+    title: 'Dursa Finance Portfolio',
+    description: 'A responsive accounting and finance portfolio with practical tools for tax calculation, loans, financial ratios, and inventory valuation.',
+    tags: ['HTML', 'CSS', 'JavaScript', 'Finance'],
+    github: 'https://github.com/Burkakoo/Dursa',
+  },
+  {
+    number: '08',
+    title: 'Grade 12 Entrance Exam Practice',
+    description: 'A React-based practice platform that helps Grade 12 students prepare with entrance exam questions and study resources.',
+    tags: ['React', 'JavaScript', 'Education'],
+    github: 'https://github.com/Burkakoo/Grade-12-Entrance-Exam-Quesion',
+  },
 ];
 
 export default function Projects() {
