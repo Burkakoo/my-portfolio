@@ -1,70 +1,37 @@
+import { FaCode, FaDatabase, FaLayerGroup } from 'react-icons/fa';
+
 export default function About() {
+  const highlights = [
+    { icon: FaLayerGroup, title: 'Product-minded', text: 'I care about the problem behind the feature and the people using it.' },
+    { icon: FaCode, title: 'End to end', text: 'From responsive interfaces to secure APIs, databases, and deployment.' },
+    { icon: FaDatabase, title: 'Built to scale', text: 'Thoughtful architecture, role-based access, and maintainable code.' },
+  ];
+
   return (
-    <section id="about" className="py-20 bg-white dark:bg-gray-800 rounded-xl shadow-lg my-12 p-8">
-      <h2 className="text-3xl font-bold text-center mb-12 dark:text-white">
-        About <span className="text-blue-600 dark:text-blue-400">Me</span>
-      </h2>
-      <div className="max-w-4xl mx-auto">
-        <p className="text-lg text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">
-          I'm a passionate Full Stack Developer with experience in creating high-quality web and mobile applications. 
-          I specialize in building scalable, user-friendly digital solutions that deliver exceptional user experiences.
-        </p>
-        <p className="text-lg text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">
-          My journey in software development has equipped me with a strong foundation in both frontend and backend technologies, 
-          allowing me to build complete, end-to-end solutions. I'm dedicated to writing clean, efficient code and staying 
-          updated with the latest industry trends and best practices.
-        </p>
-        
-        <div className="space-y-12 mt-12">
-          {/* Experience Section */}
+    <section id="about" className="border-y border-white/10 bg-slate-900/50 px-6 py-24">
+      <div className="mx-auto max-w-6xl">
+        <div className="grid gap-12 lg:grid-cols-[0.75fr_1.25fr]">
           <div>
-            <h3 className="text-2xl font-bold mb-6 dark:text-white border-b pb-2">Experience</h3>
-            <div className="space-y-6">
-              <div className="bg-gray-50 dark:bg-gray-800/50 p-6 rounded-lg border border-gray-200 dark:border-gray-700">
-                <div className="flex flex-col md:flex-row md:justify-between md:items-start">
-                  <div>
-                    <h4 className="text-xl font-semibold text-gray-900 dark:text-white">Full Stack Developer (Academic)</h4>
-                    <p className="text-blue-600 dark:text-blue-400">2022 - Present</p>
-                  </div>
-                </div>
-                <ul className="mt-4 space-y-2">
-                  <li className="flex items-start">
-                    <span className="text-blue-500 mt-1 mr-2">•</span>
-                    <span className="dark:text-gray-300">Built 11+ production-ready full-stack applications using React, ReactNative, Node.js, ASP.NET, MySQL & MongoDB</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="text-blue-500 mt-1 mr-2">•</span>
-                    <span className="dark:text-gray-300">Designed optimized MySQL & MongoDB schemas for high performance</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="text-blue-500 mt-1 mr-2">•</span>
-                    <span className="dark:text-gray-300">Integrated secure authentication (JWT) & role-based access control</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="text-blue-500 mt-1 mr-2">•</span>
-                    <span className="dark:text-gray-300">Developed REST APIs and integrated payment systems (Chapa)</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
+            <p className="text-sm uppercase tracking-[0.3em] text-cyan-300">About me</p>
+            <h2 className="mt-4 text-4xl font-semibold tracking-tight text-white sm:text-5xl">More than just code.</h2>
           </div>
-          
-          {/* Education Section */}
           <div>
-            <h3 className="text-2xl font-bold mb-6 dark:text-white border-b pb-2">Education</h3>
-            <div className="bg-gray-50 dark:bg-gray-800/50 p-6 rounded-lg border border-gray-200 dark:border-gray-700">
-              <div className="flex flex-col md:flex-row md:justify-between md:items-start">
-                <div>
-                  <h4 className="text-xl font-semibold text-gray-900 dark:text-white">BSc in Software Engineering</h4>
-                  <p className="text-blue-600 dark:text-blue-400">Haramaya University</p>
-                </div>
-                <span className="text-sm text-gray-600 dark:text-gray-400 mt-1">2022 - 2027</span>
-              </div>
-              <p className="mt-3 text-gray-700 dark:text-gray-300">
-                Specialized in full-stack development, database systems, and software engineering principles.
-              </p>
-            </div>
+            <p className="text-lg leading-8 text-slate-300">
+              I&apos;m a Software Engineering student at Haramaya University and co-founder of Afran Tech Hub. My work sits at the intersection of thoughtful product design and dependable engineering.
+            </p>
+            <p className="mt-5 leading-7 text-slate-400">
+              I enjoy creating platforms that make education, operations, and everyday work simpler. Whether I&apos;m designing a role-based education system or a focused mobile experience, I bring curiosity, ownership, and a bias toward shipping.
+            </p>
           </div>
+        </div>
+        <div className="mt-14 grid gap-4 md:grid-cols-3">
+          {highlights.map(({ icon: Icon, title, text }) => (
+            <div key={title} className="rounded-2xl border border-white/10 bg-slate-950/60 p-6">
+              <Icon className="text-cyan-300" size={21} />
+              <h3 className="mt-5 font-semibold text-white">{title}</h3>
+              <p className="mt-2 text-sm leading-6 text-slate-400">{text}</p>
+            </div>
+          ))}
         </div>
       </div>
     </section>
