@@ -61,27 +61,27 @@ const projects = [
 
 export default function Projects() {
   return (
-    <section id="projects" className="border-y border-white/10 bg-slate-900/50 px-6 py-24">
+    <section id="projects" className="border-y border-slate-200 bg-slate-100/80 px-6 py-24 dark:border-white/10 dark:bg-slate-900/50">
       <div className="mx-auto max-w-6xl">
-        <p className="text-sm uppercase tracking-[0.3em] text-cyan-300">Selected work</p>
+        <p className="text-sm font-medium uppercase tracking-[0.3em] text-cyan-700 dark:text-cyan-300">Selected work</p>
         <div className="mt-4 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
-          <h2 className="text-4xl font-semibold tracking-tight text-white sm:text-5xl">Things I&apos;ve built.</h2>
-          <a href="https://github.com/Burkakoo?tab=repositories" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-sm text-cyan-300 transition hover:text-cyan-200">
+          <h2 className="text-4xl font-semibold tracking-tight text-slate-900 dark:text-white sm:text-5xl">Things I&apos;ve built.</h2>
+          <a href="https://github.com/Burkakoo?tab=repositories" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-sm font-medium text-cyan-700 transition hover:text-cyan-800 dark:font-normal dark:text-cyan-300 dark:hover:text-cyan-200">
             See all repositories <FaArrowUpRightFromSquare size={12} />
           </a>
         </div>
         <div className="mt-12 space-y-4">
           {projects.map((project) => (
-            <article key={project.number} className="group grid gap-6 rounded-2xl border border-white/10 bg-slate-950/60 p-6 transition hover:border-cyan-300/40 sm:grid-cols-[80px_1fr_auto] sm:items-center sm:p-8">
-              <span className="font-mono text-sm text-cyan-300">{project.number}</span>
+            <article key={project.number} className="group grid gap-6 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-cyan-700/40 hover:shadow-md dark:border-white/10 dark:bg-slate-950/60 dark:shadow-none dark:hover:border-cyan-300/40 sm:grid-cols-[80px_1fr_auto] sm:items-center sm:p-8">
+              <span className="font-mono text-sm font-medium text-cyan-700 dark:font-normal dark:text-cyan-300">{project.number}</span>
               <div>
-                <h3 className="text-xl font-semibold text-white">{project.title}</h3>
-                <p className="mt-3 max-w-3xl text-sm leading-6 text-slate-400">{project.description}</p>
+                <h3 className="text-xl font-semibold text-slate-900 dark:text-white">{project.title}</h3>
+                <p className="mt-3 max-w-3xl text-sm leading-6 text-slate-600 dark:text-slate-400">{project.description}</p>
                 <div className="mt-4 flex flex-wrap gap-2">
-                  {project.tags.map((tag) => <span key={tag} className="text-xs text-slate-500">#{tag}</span>)}
+                  {project.tags.map((tag) => <span key={tag} className="text-xs text-slate-500 dark:text-slate-400">#{tag}</span>)}
                 </div>
               </div>
-              <a href={project.github} target="_blank" rel="noreferrer" aria-label={`View ${project.title} on GitHub`} className="flex h-11 w-11 items-center justify-center rounded-full border border-white/10 text-slate-300 transition group-hover:border-cyan-300 group-hover:text-cyan-300">
+              <a href={project.github} target="_blank" rel="noreferrer" aria-label={`View ${project.title} on GitHub`} className="flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 text-slate-700 transition group-hover:border-cyan-700 group-hover:text-cyan-700 dark:border-white/10 dark:text-slate-300 dark:group-hover:border-cyan-300 dark:group-hover:text-cyan-300">
                 <FaGithub size={18} />
               </a>
             </article>
