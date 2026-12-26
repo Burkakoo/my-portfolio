@@ -4,10 +4,13 @@ import App from './App';
 import './index.css';
 
 const container = document.getElementById('root');
-const root = createRoot(container);
 
-root.render(
+if (!container) {
+  throw new Error('Root element #root not found in index.html');
+}
+
+createRoot(container).render(
   <React.StrictMode>
     <App />
-  </React.StrictMode>
+  </React.StrictMode>,
 );
