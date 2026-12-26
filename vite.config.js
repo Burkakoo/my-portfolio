@@ -5,11 +5,13 @@ export default defineConfig({
   plugins: [react()],
   server: {
     port: 3000,
-    open: true
-  }
-  ,
+    open: false,
+    allowedHosts: true,
+  },
+  preview: {
+    allowedHosts: true,
+  },
   build: {
-    outDir: 'dist'
-  }
+    outDir: 'dist',
+  },
 });
-
